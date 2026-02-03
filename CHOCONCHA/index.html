@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Proyecto turístico El Cerrito - Jipijapa. Cultura Manteña, naturaleza y rituales ancestrales.">
+    <title>El Cerrito | Jipijapa-Choconchá</title>
+                
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+//ENCABEZADO
+    <nav class="navbar">
+        <div class="logo">🌿 El Cerrito</div>
+        <ul class="nav-links">
+            <li><a href="#experiencia">Experiencia</a></li>
+            <li><a href="#choconcha">Historia</a></li>
+            <li><a href="#video-zona">El Ceibo</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+        </ul>
+        <a href="https://wa.me/593978995441" target="_blank" class="btn-nav">Reservar</a>
+    </nav>
+//PRESENTACION_DE_LA PAGINA
+    <header class="hero">
+        <div class="hero-content">
+            <h1>CHOCONCHÁ Y SAN JACINTO DE DADAL: TIERRA ANCESTRAL</h1>
+            <p>DONDE EMPIEZA REALMENTE LA VERDAD Y LA VIDA</p>
+            <a href="#experiencia" class="btn-principal">📍 Iniciar la Aventura</a>
+        </div>
+    </header>
+//TIEMPO DEL RECORRIDO DE EL SENDERO
+    <section class="ficha-tecnica">
+        <div class="dato"><span>2 h</span><label>Duración</label></div>
+        <div class="dato"><span>Media</span><label>Dificultad</label></div>
+        <div class="dato"><span>Cultural</span><label>Enfoque</label></div>
+    </section>
+//INICIO A LA HISTORIA 
+    <div class="container" id="experiencia">
+        <div class="intro-text">
+            <h2>Más que un Sendero, un Legado</h2>
+            <p>Estás pisando tierra sagrada. Se han encontrado vestigios que sugieren que este valle fue un centro importante para las <strong>Culturas locales</strong>.</p>
+        </div>
+        //TARJETA DE PRESENTACION Y AUDIO DE RELATO
+
+        <div class="experiencia-grid">
+            <div class="experiencia-card">
+                <span class="icono-card">⛰️</span>
+                <h3>Guardianes de Piedra</h3>
+                <p>Los cerros que rodean el valle como murallas naturales. Para nuestros abuelos, estos cerros tienen espíritu.</p>
+            </div>
+            
+            <div class="experiencia-card">
+                <span class="icono-card">🌳</span>
+                <h3>El Ceibo: Tecnología Natural</h3>
+                <p>Un tanque de agua vivo. Su corteza verde realiza fotosíntesis incluso sin hojas.</p>
+            </div>
+            
+            <div class="experiencia-card">
+                <span class="icono-card">🏺</span>
+                <h3>Historia Viva</h3>
+                <p>Escucha sobre las artesanías de nuestros antepasados</p>
+                <div class="audio-player-box" style="margin-top:10px;">
+                    <span class="audio-title">▶️ Relato Ancestral</span>
+                    <audio controls style="width:100%; margin-top:5px;">
+                        <source src="IMG/audio.mp3" type="audio/mpeg">
+                        Tu navegador no soporta el audio.
+                    </audio>
+                </div>
+            </div>
+        </div>
+    </div>
+//INFORMACION DE CHOCONCHA
+    <section class="choconcha-section" id="choconcha">
+        <div class="container">
+            <div class="choconcha-header">
+                <h2>Choconcha: El Libro Abierto del Pasado</h2>
+                <p style="max-width: 600px; margin: 0 auto; opacity: 0.9;">
+                    Descubre la sabiduría de quienes habitaron estas tierras antes que nosotros. </  p>
+            </div>
+// TARJETA DE PRESENTACION DE LUGARES QUE VALEN LA PENA PROMOVEER QUE CONOSCA LA GENTE
+            <div class="experiencia-grid"> 
+                <div class="choconcha-item">
+                    <img src="IMG/huella hispanica.jpg" alt="Vestigios" class="foto-tarjeta" onerror="this.src='https://images.unsplash.com/photo-1599582103328-8686619dfb4f?auto=format&fit=crop&w=500&q=60'">
+                    <h3>🏺 Huellas Prehispánicas</h3>
+                    <p class="relato-tarjeta">"La tierra nos habla con fragmentos de cerámica y herramientas de piedra."</p>
+                </div>
+
+                <div class="choconcha-item">
+                    <img src="IMG/POSO CHOCONCHA.jpeg" alt="Pozo Andil" class="foto-tarjeta" onerror="this.src='https://images.unsplash.com/photo-1570535894236-8e5616b24d77?auto=format&fit=crop&w=500&q=60'">
+                    <h3>💧 Pozo de Andil</h3>
+                    <p class="relato-tarjeta">"Aguas medicinales ricas en minerales, famosas por sus propiedades curativas."</p>
+                </div>
+
+                <div class="choconcha-item">
+                    <img src="IMG/POSO .jpeg" alt="Ingeniería" class="foto-tarjeta" onerror="this.src='https://images.unsplash.com/photo-1533551065487-1627c2447933?auto=format&fit=crop&w=500&q=60'">
+                    <h3>🏛️ Ingeniería Ancestral</h3>
+                    <p class="relato-tarjeta">"Estructuras de piedra diseñadas para lavatorios o algun tipo de bautisterio;  Pila bautismal de un centro ceremonial.
+                </div>
+
+                <div class="choconcha-item">
+                    <img src="IMG/ritual-lluvia.jpg" onerror="this.src='https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60'" alt="Ritual" class="foto-tarjeta">
+                    <h3>🌧️ Conexión Natural</h3>
+                    <p class="relato-tarjeta">"El respeto a la lluvia y a los ciclos naturales mantiene viva nuestras comunidades.
+                </div>
+            </div>
+            
+            <div class="container" id="video-zona" style="text-align: center; margin-top: 60px;">
+                <div class="intro-text" style="background: rgba(255,255,255,0.95); border-left: 6px solid #2e8b57; text-align: left;">
+                    <h2 style="color: #2e8b57; margin-bottom: 15px;">🎬 El Gigante Verde (El Ceibo)</h2>
+                    <p style="font-size: 1.1rem; margin-bottom: 25px;">
+                        Mira cómo este árbol domina el bosque seco y protege el agua.
+                    </p>
+                    <div class="video-responsive-container">
+                        <video controls class="video-responsive">
+                            <source src="IMG/WhatsApp Video 2025-12-17 at 08.25.06.mp4" type="video/mp4">
+                            Tu navegador no soporta video.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+//AREA FINAL DONDE SE MUESTRA CONTACTO DE GUIA Y PROXIMAMENTE DE PLANTEA REALIZAR UNA PEQUEÑA BASE DE DATO QUE PERMITA CREAR UN PEQUEÑO REGISTRO Y CONTROLAR QUIENES ACCEDEN A LA PAGINA DESDE QUE PAIS O PROVINCIA VISITAN
+    <section class="contacto-ubicacion" id="ubicacion">
+        <div class="container footer-grid">
+            <div class="footer-col-info">
+                <h2 style="color: #D2691E; font-size: 2rem;">Ven a conocer la historia real</h2>
+                <p>Vivencias comunitarias, gastronomía milenaria, Cultura y patrimonio 
+                <div class="info-contacto">
+                    <p>📞 <strong>Reservas:</strong> +593 99 999 9999</p>
+                    <p>📍 <strong>Ubicación:</strong> Comunidad San Jacinto de Dadal.
+                </div>
+                <a href="https://wa.me/593978995441" target="_blank" class="btn-principal" style="background: #25D366; font-size: 0.9rem; padding: 12px 25px; margin-top: 20px;">
+                    💬 Contactar Guía
+                </a>
+            </div>
+            <div class="footer-col-mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15951.36934898148!2d-80.58494165!3d-1.35208335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x902c019910d65609%3A0xc6c78a05c74765d7!2sJipijapa!5e0!3m2!1ses!2sec!4v1700000000000!5m2!1ses!2sec" width="100%" height="100%" style="border:0; border-radius: 20px;" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <div class="chatbot-container">
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">
+                <div class="chat-guide-info">
+                    <img src="IMG/rasta.png" alt="Don Jacinto" onerror="this.src='https://cdn-icons-png.flaticon.com/512/3579/3579166.png'">
+                    <div><h4>Don Jacinto</h4> <small id="statusText">🟢 En línea (IA)</small></div>
+                </div>
+                <button class="close-chat" onclick="toggleChat()">×</button>
+            </div>
+            
+            <div class="chat-body" id="chatBody">
+                <div class="message-bot">
+                    ¡Qué fue mi pana! 🤠 Soy Don Jacinto. <br>
+                    Pregúntame sobre el <b>Cerrito</b>, la <b>Cultura Manteña</b> o el <b>Pozo de Choconcha</b>.
+                </div>
+            </div>
+            
+            <div class="chat-input-area" style="padding: 15px; display: flex; gap: 8px; border-top: 1px solid #eee; background: white;">
+                <input type="text" id="userInput" placeholder="Escribe aquí..." style="flex: 1; padding: 12px; border: 1px solid #ddd; border-radius: 25px; outline: none;" autocomplete="off">
+                <button id="sendBtn" onclick="procesarMensaje()" style="background: #2e8b57; color: white; border: none; width: 45px; height: 45px; border-radius: 50%; cursor: pointer;">➤</button>
+            </div>
+        </div>
+        
+        <button class="chat-toggle-btn" onclick="toggleChat()">
+            <span class="notification-dot">1</span>
+            <img src="IMG/rasta.png" alt="Chat" onerror="this.src='https://cdn-icons-png.flaticon.com/512/3579/3579166.png'">
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

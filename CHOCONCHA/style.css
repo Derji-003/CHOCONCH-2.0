@@ -1,0 +1,134 @@
+/* =========================================
+   ESTILO FINAL: EL CERRITO + CHATBOT
+   ========================================= */
+
+html { scroll-behavior: smooth; }
+
+:root {
+    --verde-bosque: #2e8b57;
+    --tierra: #8B4513;
+    --turquesa: #00ACC1;
+    --fondo-oscuro: rgba(0, 0, 0, 0.6);
+    --blanco-cristal: rgba(255, 255, 255, 0.92);
+}
+
+body {
+    margin: 0; padding: 0;
+    font-family: 'Open Sans', sans-serif;
+    color: #333; line-height: 1.6;
+    background-image: linear-gradient(var(--fondo-oscuro), var(--fondo-oscuro)), url('IMG/VISTA.jpg');
+    background-attachment: fixed; 
+    background-size: cover; 
+    background-position: center;
+}
+
+h1, h2, h3 { font-family: 'Montserrat', sans-serif; font-weight: 700; margin-top: 0; }
+
+/* --- NAVBAR --- */
+.navbar {
+    position: fixed; top: 0; left: 0; width: 100%;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 15px 50px; z-index: 1000;
+    background: rgba(0, 0, 0, 0.3); backdrop-filter: blur(10px);
+    font-family: 'Montserrat', sans-serif; box-sizing: border-box;
+}
+.logo { color: white; font-size: 1.4rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; text-shadow: 0 2px 5px rgba(0,0,0,0.5); }
+.nav-links { list-style: none; display: flex; gap: 25px; margin: 0; padding: 0; }
+.nav-links li a { color: white; text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: color 0.3s; text-shadow: 0 1px 3px rgba(0,0,0,0.8); }
+.nav-links li a:hover { color: #fcd116; }
+.btn-nav {
+    background-color: rgba(255, 255, 255, 0.2); color: white; padding: 8px 18px;
+    border-radius: 30px; font-weight: bold; border: 1px solid rgba(255,255,255,0.4);
+    transition: all 0.3s ease; text-decoration: none; font-size: 0.9rem;
+}
+.btn-nav:hover { background-color: #D2691E; border-color: #D2691E; }
+
+/* --- HERO --- */
+.hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white; padding: 20px; padding-top: 80px; }
+.hero h1 { font-size: 3rem; text-shadow: 2px 2px 8px black; margin-bottom: 15px; }
+.hero p { font-size: 1.3rem; font-weight: 600; text-shadow: 1px 1px 4px black; }
+.btn-principal { background-color: #D2691E; color: white; padding: 15px 35px; text-decoration: none; font-weight: bold; border-radius: 50px; transition: transform 0.3s; display: inline-block; margin-top: 20px; }
+.btn-principal:hover { transform: scale(1.05); background-color: #A0522D; }
+
+/* --- FICHA TÉCNICA --- */
+.ficha-tecnica {
+    background: rgba(46, 139, 87, 0.95); color: white;
+    display: flex; justify-content: center; flex-wrap: wrap;
+    padding: 25px 0; border-radius: 20px 20px 0 0;
+    max-width: 900px; margin: -50px auto 0 auto; position: relative; z-index: 2;
+}
+.dato { text-align: center; margin: 10px 30px; }
+.dato span { display: block; font-size: 1.8rem; font-weight: 800; }
+
+/* --- CONTENEDORES --- */
+.container { max-width: 1100px; margin: 0 auto; padding: 80px 20px 60px 20px; }
+.intro-text { background: var(--blanco-cristal); padding: 40px; border-radius: 15px; text-align: center; margin-bottom: 50px; box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+.intro-text h2 { color: var(--tierra); }
+
+.experiencia-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+.experiencia-card { background: var(--blanco-cristal); padding: 30px; border-radius: 15px; text-align: center; transition: transform 0.3s; border-bottom: 4px solid var(--verde-bosque); }
+.experiencia-card:hover { transform: translateY(-5px); }
+.icono-card { font-size: 3rem; display: block; margin-bottom: 15px; }
+
+/* --- SECCIÓN HISTORIA --- */
+.choconcha-section { background: rgba(224, 247, 250, 0.9); padding: 80px 0; border-top: 6px solid var(--turquesa); border-bottom: 6px solid var(--turquesa); scroll-margin-top: 70px; }
+.choconcha-header { text-align: center; margin-bottom: 40px; }
+.choconcha-item { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); display: flex; flex-direction: column; height: 100%; }
+.foto-tarjeta { width: 100%; height: 220px; object-fit: cover; border-radius: 8px; margin-bottom: 15px; }
+.relato-tarjeta { font-style: italic; color: #555; font-size: 0.95rem; margin-top: auto; }
+
+/* --- VIDEO --- */
+.video-responsive-container { background: black; padding: 20px; border-radius: 10px; margin-top: 20px; display: flex; justify-content: center; }
+.video-responsive { width: 100%; max-width: 450px; height: auto; border-radius: 5px; display: block; }
+
+/* --- FOOTER --- */
+.contacto-ubicacion { background: rgba(30, 30, 30, 0.95); color: white; padding: 60px 0; margin-top: 50px; scroll-margin-top: 70px; }
+.footer-grid { display: flex; flex-wrap: wrap; gap: 40px; }
+.footer-col-info { flex: 1; min-width: 300px; }
+.footer-col-mapa { flex: 1; min-width: 300px; height: 350px; }
+
+/* --- ESTILOS DEL CHATBOT --- */
+.chatbot-container { position: fixed; bottom: 25px; right: 25px; z-index: 1000; font-family: 'Open Sans', sans-serif; }
+.chat-toggle-btn {
+    width: 70px; height: 70px; border-radius: 50%; border: 3px solid white; cursor: pointer;
+    overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.4); padding: 0;
+    transition: transform 0.3s; background: white; display: flex; align-items: center; justify-content: center;
+}
+.chat-toggle-btn:hover { transform: scale(1.1); }
+.chat-toggle-btn img { width: 100%; height: 100%; object-fit: cover; }
+.notification-dot {
+    position: absolute; top: 0; right: 0; background: red; color: white;
+    width: 20px; height: 20px; border-radius: 50%; font-size: 11px; font-weight: bold;
+    display: flex; align-items: center; justify-content: center; z-index: 10; border: 2px solid white;
+}
+.chat-window {
+    position: fixed; bottom: 100px; right: 25px;
+    width: 340px; height: 500px; max-height: 80vh; 
+    background: white; border-radius: 15px; box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    display: none; flex-direction: column; z-index: 1001; overflow: hidden; 
+}
+.chat-window.active { display: flex; animation: slideUp 0.3s ease; }
+@keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+.chat-header {
+    background: linear-gradient(135deg, #009e60, #fcd116, #ce1126);
+    color: white; padding: 15px; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;
+}
+.chat-guide-info { display: flex; align-items: center; gap: 10px; }
+.chat-guide-info img { width: 45px; height: 45px; border-radius: 50%; border: 2px solid white; background: white; padding: 2px; }
+.close-chat { background: none; border: none; color: white; font-size: 1.5rem; cursor: pointer; }
+
+.chat-body { padding: 20px; background: #f5f7f9; flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; }
+.message-bot { align-self: flex-start; background: white; padding: 12px 18px; border-radius: 18px 18px 18px 5px; max-width: 85%; box-shadow: 0 2px 5px rgba(0,0,0,0.05); font-size: 0.95rem; color: #444; border-left: 3px solid #fcd116; }
+.message-user { align-self: flex-end; background: #dcf8c6; padding: 12px 18px; border-radius: 18px 18px 5px 18px; max-width: 85%; box-shadow: 0 2px 5px rgba(0,0,0,0.05); font-size: 0.95rem; color: #333; }
+.loading-msg { font-style: italic; color: #888; font-size: 12px; margin-left: 10px; }
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+    .navbar { padding: 10px 20px; flex-direction: column; background: rgba(0,0,0,0.85); }
+    .nav-links { margin-top: 10px; gap: 15px; font-size: 0.85rem; flex-wrap: wrap; justify-content: center; }
+    .btn-nav { display: none; }
+    .hero { padding-top: 140px; }
+    .hero h1 { font-size: 2rem; }
+    .chat-window { width: 90%; right: 5%; bottom: 90px; }
+}
